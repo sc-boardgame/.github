@@ -1,0 +1,42 @@
+name: Bug report
+description: Something does not work, or the game does not follow the rules
+labels: [bug, needs-triage]
+body:
+  - type: dropdown
+    id: component
+    attributes:
+      label: Where did it happen?
+      options:
+        - Browser client (ui-browser)
+        - Terminal client (ui-console)
+        - Game rules (rulesEngine)
+        - Game server (server)
+        - Lobby, sign-in or game creation
+        - AI players (ai)
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: Include the steps to get there if you know them.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+      description: For rules problems, quote the rulebook or FAQ entry.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Shown in the game's menu, or the commit you built from.
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else
+      description: Screenshots, logs, browser and device.
